@@ -1,0 +1,47 @@
+.stApp {
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg,
+      #7dd3fc 0%,    /* Light Sky Blue */
+      #a78bfa 25%,   /* Soft Purple */
+      #f472b6 50%,   /* Vibrant Pink */
+      #c084fc 75%,   /* Bright Lavender */
+      #93c5fd 100%   /* Soft Blue Finish */
+    );
+    background-attachment: fixed;
+}
+
+
+.card{
+    background-color: #040404;
+    padding: 2px;
+    border-radius: 1px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+h1,h2,h3 {
+    color:#0f172a;
+}
+/*Metric box*/
+div[data-testid = "metric-container"] {
+    background-color: #91bbe5;
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.prediction-box{
+    background: linear-gradient(
+        135deg,
+        #1d6ebf,
+        #7d8d97,
+        #1d6ebf
+    );
+    padding: 22px;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-top: 15px;
+}
